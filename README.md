@@ -30,23 +30,23 @@ One Kubernetes error per video, its real causes reproduced on a real cluster and
 
 | Video | Length | Lab files |
 |---|---|---|
-| [Kubernetes Ingress 502 Bad Gateway, 503, 504 Gateway Timeout: Every Cause, Fixed Live](https://youtu.be/RBaryU1dW6o) | 33:57 | [`ingress/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ingress) |
-| [Readiness Probe Failed: context deadline exceeded + Volume Node Affinity Conflict, Fixed Live](https://youtu.be/U8N-DLM4oKc) | 7:52 | [`fromcomments/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/fromcomments) |
-| [Kubernetes Pod Evicted: Every Cause, Reproduced and Fixed Live](https://youtu.be/HBmxbUFjAyA) | 22:09 | [`evicted/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/evicted) |
-| [kubectl drain Blocked by a PodDisruptionBudget: Every Cause, Fixed Live](https://youtu.be/s2DACOfRuUk) | 23:44 | [`pdbdrain/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pdbdrain) |
-| [Kubernetes ImagePullBackOff: Every Cause, Reproduced and Fixed Live](https://youtu.be/Q9iivK18sqQ) | 20:21 | [`imagepullbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/imagepullbackoff) |
-| [Kubernetes Pod Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/r_57sxRIfaE) | 21:10 | [`pending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pending) |
-| [Kubernetes CreateContainerConfigError: Every Cause, Reproduced and Fixed Live](https://youtu.be/bpZgjtk2178) | 14:57 | [`createcontainerconfigerror/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/createcontainerconfigerror) |
-| [Kubernetes Readiness Probe Failed (Running but 0/1 READY): Every Cause, Fixed Live](https://youtu.be/7SBmD49nmiE) | 16:34 | [`readinessprobe/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/readinessprobe) |
-| [Kubernetes Service Not Reachable: Every Cause, Reproduced and Fixed Live](https://youtu.be/FU7Ysfl8gZw) | 17:18 | [`servicenotreachable/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/servicenotreachable) |
-| [Kubernetes DNS Failures (Could not resolve host): Every Cause, Fixed Live](https://youtu.be/cLwmaKqMT4o) | 12:59 | [`dns/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/dns) |
-| [Kubernetes PVC Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/X_J2yib00B0) | 12:53 | [`pvcpending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pvcpending) |
-| [Kubernetes Node NotReady: Every Cause, Reproduced and Fixed Live](https://youtu.be/kBOQxasTQP4) | 7:49 | [`nodenotready/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nodenotready) |
-| [Kubernetes RBAC "forbidden": Every Cause, Reproduced and Fixed Live](https://youtu.be/LdSjAUdjD7M) | 14:42 | [`rbacforbidden/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/rbacforbidden) |
-| [Kubernetes Pod Stuck in Terminating: Every Cause, Reproduced and Fixed Live](https://youtu.be/WociR47yGRU) | 10:35 | [`terminating/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminating) |
-| [Kubernetes HPA Not Scaling (unknown targets): Every Cause, Fixed Live](https://youtu.be/X7rBvGi6ujc) | 12:47 | [`hpa/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/hpa) |
-| [Kubernetes CronJob Not Running: Every Cause, Reproduced and Fixed Live](https://youtu.be/UQbU7HyRkwQ) | 12:47 | [`cronjob/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/cronjob) |
-| [Kubernetes CrashLoopBackOff: 6 Real Causes, Broken and Fixed Live](https://youtu.be/wVieweYn-cM) | 19:25 | [`crashloopbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/crashloopbackoff) |
+| [502 Bad Gateway Kubernetes Ingress (plus 503, 504): 11 Causes, Fixed Live](https://youtu.be/RBaryU1dW6o) | 33:57 | [`ingress/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ingress) |
+| [Readiness probe failed: context deadline exceeded + volume node affinity conflict](https://youtu.be/U8N-DLM4oKc) | 7:52 | [`fromcomments/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/fromcomments) |
+| [Kubernetes Pod Evicted: 5 Causes and How to Fix Each (Live)](https://youtu.be/HBmxbUFjAyA) | 22:09 | [`evicted/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/evicted) |
+| [kubectl drain Cannot evict pod (PodDisruptionBudget): 7 Causes, Fixed Live](https://youtu.be/s2DACOfRuUk) | 23:44 | [`pdbdrain/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pdbdrain) |
+| [Kubernetes ImagePullBackOff: 7 Causes and How to Fix Each (Live)](https://youtu.be/Q9iivK18sqQ) | 20:21 | [`imagepullbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/imagepullbackoff) |
+| [Kubernetes Pod Stuck in Pending: 9 Causes and How to Fix Each (Live)](https://youtu.be/r_57sxRIfaE) | 21:10 | [`pending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pending) |
+| [Kubernetes CreateContainerConfigError: 7 Causes and Fixes (Live)](https://youtu.be/bpZgjtk2178) | 14:57 | [`createcontainerconfigerror/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/createcontainerconfigerror) |
+| [Kubernetes Readiness probe failed, Pod 0/1 READY: 8 Causes, Fixed Live](https://youtu.be/7SBmD49nmiE) | 16:34 | [`readinessprobe/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/readinessprobe) |
+| [Kubernetes Service Not Reachable: 8 Causes and How to Fix Each (Live)](https://youtu.be/FU7Ysfl8gZw) | 17:18 | [`servicenotreachable/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/servicenotreachable) |
+| [Kubernetes DNS: Could not resolve host - 6 Causes, Fixed Live](https://youtu.be/cLwmaKqMT4o) | 12:59 | [`dns/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/dns) |
+| [Kubernetes PVC Stuck in Pending: 6 Causes and How to Fix Each (Live)](https://youtu.be/X_J2yib00B0) | 12:53 | [`pvcpending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pvcpending) |
+| [Kubernetes Node NotReady: 3 Causes and How to Fix Each (Live)](https://youtu.be/kBOQxasTQP4) | 7:49 | [`nodenotready/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nodenotready) |
+| [Kubernetes RBAC Forbidden (cannot list resource): 7 Causes, Fixed Live](https://youtu.be/LdSjAUdjD7M) | 14:42 | [`rbacforbidden/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/rbacforbidden) |
+| [Kubernetes Pod Stuck in Terminating: 4 Causes and Fixes (Live)](https://youtu.be/WociR47yGRU) | 10:35 | [`terminating/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminating) |
+| [Kubernetes HPA Not Scaling (targets unknown): 6 Causes, Fixed Live](https://youtu.be/X7rBvGi6ujc) | 12:47 | [`hpa/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/hpa) |
+| [Kubernetes CronJob Not Running: 7 Causes and How to Fix Each (Live)](https://youtu.be/UQbU7HyRkwQ) | 12:47 | [`cronjob/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/cronjob) |
+| [Kubernetes CrashLoopBackOff: 6 Causes and How to Fix Each (Live)](https://youtu.be/wVieweYn-cM) | 19:25 | [`crashloopbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/crashloopbackoff) |
 
 #### 🟪 Terraform errors, fixed live
 
@@ -54,25 +54,9 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 
 | Video | Length | Lab files |
 |---|---|---|
-| [Terraform Error: Cycle: 10 Causes, Fixed Live](https://youtu.be/ZVXJ-F-A3VQ) | 22:33 | [`terraform-cycle/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-cycle) |
-| [Terraform Invalid for_each argument / Invalid count argument: 9 Causes, Fixed Live](https://youtu.be/Bv4gVysU9J8) | 24:43 | [`terraform-invalidforeach/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-invalidforeach) |
-| [Terraform Error acquiring the state lock: 7 Causes on an S3 Backend, Fixed Live](https://youtu.be/gZGaUoDeQzo) | 18:57 | [`terraform-statelock/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-statelock) |
-
----|---|---|
-| [kubectl drain Blocked by a PodDisruptionBudget: Every Cause, Fixed Live](https://youtu.be/s2DACOfRuUk) | 23:44 | [`pdbdrain/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pdbdrain) |
-| [ImagePullBackOff: Every Cause, Reproduced and Fixed Live](https://youtu.be/Q9iivK18sqQ) | 20:21 | [`imagepullbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/imagepullbackoff) |
-| [Pod Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/r_57sxRIfaE) | 21:10 | [`pending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pending) |
-| [CreateContainerConfigError: Every Cause, Reproduced and Fixed Live](https://youtu.be/bpZgjtk2178) | 14:57 | [`createcontainerconfigerror/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/createcontainerconfigerror) |
-| [Readiness Probe Failed (Running but 0/1 READY): Every Cause, Fixed Live](https://youtu.be/7SBmD49nmiE) | 16:34 | [`readinessprobe/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/readinessprobe) |
-| [Service Not Reachable: Every Cause, Reproduced and Fixed Live](https://youtu.be/FU7Ysfl8gZw) | 17:18 | [`servicenotreachable/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/servicenotreachable) |
-| [DNS Failures (Could not resolve host): Every Cause, Fixed Live](https://youtu.be/cLwmaKqMT4o) | 12:59 | [`dns/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/dns) |
-| [PVC Stuck in Pending: Every Cause, Reproduced and Fixed Live](https://youtu.be/X_J2yib00B0) | 12:53 | [`pvcpending/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/pvcpending) |
-| [Node NotReady: Every Cause, Reproduced and Fixed Live](https://youtu.be/kBOQxasTQP4) | 7:49 | [`nodenotready/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nodenotready) |
-| [RBAC "forbidden": Every Cause, Reproduced and Fixed Live](https://youtu.be/LdSjAUdjD7M) | 14:42 | [`rbacforbidden/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/rbacforbidden) |
-| [Pod Stuck in Terminating: Every Cause, Reproduced and Fixed Live](https://youtu.be/WociR47yGRU) | 10:35 | [`terminating/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminating) |
-| [HPA Not Scaling (unknown targets): Every Cause, Fixed Live](https://youtu.be/X7rBvGi6ujc) | 12:47 | [`hpa/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/hpa) |
-| [CronJob Not Running: Every Cause, Reproduced and Fixed Live](https://youtu.be/UQbU7HyRkwQ) | 12:47 | [`cronjob/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/cronjob) |
-| [CrashLoopBackOff: 6 Real Causes, Broken and Fixed Live](https://youtu.be/wVieweYn-cM) | 19:25 | [`crashloopbackoff/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/crashloopbackoff) |
+| [Terraform Error: Cycle - 10 Causes and How to Fix Each (Live)](https://youtu.be/ZVXJ-F-A3VQ) | 22:33 | [`terraform-cycle/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-cycle) |
+| [Terraform Invalid for_each argument / Invalid count: 9 Causes (Live)](https://youtu.be/Bv4gVysU9J8) | 24:43 | [`terraform-invalidforeach/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-invalidforeach) |
+| [Terraform Error acquiring the state lock: 7 Causes and Fixes (Live)](https://youtu.be/gZGaUoDeQzo) | 18:57 | [`terraform-statelock/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-statelock) |
 
 ---
 
