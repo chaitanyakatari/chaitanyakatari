@@ -18,11 +18,21 @@
 
 #### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 1 video in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 11 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Length | Lab files |
 |---|---|---|
-| [What is a Docker container really? A Linux process, proven live](https://youtu.be/r0YqNTYSJcs) | 15:19 | [`docker-container/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-container) |
+| [What is a Docker container really? A Linux process, proven live](https://youtu.be/r0YqNTYSJcs) | 15:20 | [`docker-container/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-container) |
+| [Docker image layers explained: why deleting a file doesn't shrink your image](https://youtu.be/5y1nCLSgurQ) | 15:26 | [`docker-images/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-images) |
+| [Your first Dockerfile: FROM, RUN, COPY, CMD and EXPOSE, written, built and proven live](https://youtu.be/llVtzaUk8VQ) | 12:48 | [`docker-dockerfile/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-dockerfile) |
+| [Docker CMD vs ENTRYPOINT: why docker stop waits, then exit code 137 (PID 1 and SIGTERM, shown live)](https://youtu.be/VtSZ_VvzyHg) | 19:49 | [`docker-entrypoint/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-entrypoint) |
+| [Docker containers can't talk to each other? Docker networking explained live: bridge, DNS and -p](https://youtu.be/RBUCgS82f7U) | 19:44 | [`docker-networking/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-networking) |
+| [Why your Docker build is slow: Docker layer caching, COPY order and .dockerignore, shown live](https://youtu.be/YmPdr1EbCEY) | 11:54 | [`docker-cache/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-cache) |
+| [Docker container exit code 137, OOMKilled: memory and CPU limits, swap and throttling, shown live](https://youtu.be/2UkcWWa-OIU) | 13:40 | [`docker-limits/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-limits) |
+| [Reduce Docker image size and harden it: 1.64GB to 114MB, non-root, distroless, read-only, live](https://youtu.be/L3yO0r0PDJk) | 15:12 | [`docker-harden/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-harden) |
+| [Docker multi-stage build: reduce Docker image size from 1.43GB to 12.5MB (Go app, measured live)](https://youtu.be/0u9ycfWGREM) | 12:00 | [`docker-multistage/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-multistage) |
+| [Docker Compose depends_on doesn't wait for the database: healthcheck and service_healthy, live](https://youtu.be/ZdxwRkxv4HQ) | 13:25 | [`docker-health/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-health) |
+| [Docker volume vs bind mount vs tmpfs: what survives docker rm, and where volumes are stored, live](https://youtu.be/hnLIxnZuDto) | 18:29 | [`docker-volumes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-volumes) |
 
 #### ☸️ Kubernetes errors, fixed live
 
@@ -57,6 +67,24 @@ One Terraform error per video, its real causes reproduced and fixed live. **[Wat
 | [Terraform Error: Cycle - 10 Causes and How to Fix Each (Live)](https://youtu.be/ZVXJ-F-A3VQ) | 22:33 | [`terraform-cycle/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-cycle) |
 | [Terraform Invalid for_each argument / Invalid count: 9 Causes (Live)](https://youtu.be/Bv4gVysU9J8) | 24:43 | [`terraform-invalidforeach/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-invalidforeach) |
 | [Terraform Error acquiring the state lock: 7 Causes and Fixes (Live)](https://youtu.be/gZGaUoDeQzo) | 18:57 | [`terraform-statelock/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terraform-statelock) |
+
+#### ⎈ Helm, hands-on
+
+Helm from the ground up, each concept shown live on a real Kubernetes cluster. **[Watch all 2 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXVQqdmaUvXc)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Helm tutorial: what helm install, upgrade and rollback really do (Helm 4, live)](https://youtu.be/0DscNgfqWVk) | 14:13 | [`helm-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-basics) |
+| [Helm chart tutorial: your first Helm chart, from helm create to install (Helm 4)](https://youtu.be/pEWNP3D-6C0) | 15:47 | [`helm-chart/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-chart) |
+
+#### 🐙 Argo CD, hands-on
+
+GitOps with Argo CD from the ground up, each concept shown live on a real Kubernetes cluster. **[Watch all 2 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLelUR6mvhUbQ)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Argo CD tutorial for beginners: GitOps from zero, live (install, sync, self heal, prune)](https://youtu.be/prA3uvN72Nk) | 18:29 | [`argocd-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/argocd-basics) |
+| [Argo CD OutOfSync after a successful sync? 4 causes, fixed live](https://youtu.be/d_jiYm6atYA) | 18:18 | [`argocd-outofsync/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/argocd-outofsync) |
 
 ---
 
