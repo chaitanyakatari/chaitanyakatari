@@ -18,7 +18,7 @@
 
 #### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 11 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 12 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -33,6 +33,7 @@ Docker from the ground up, each concept shown live. **[Watch all 11 videos in th
 | [Docker multi-stage build: reduce Docker image size from 1.43GB to 12.5MB (Go app, measured live)](https://youtu.be/0u9ycfWGREM) | 12:00 | [`docker-multistage/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-multistage) |
 | [Docker Compose depends_on doesn't wait for the database: healthcheck and service_healthy, live](https://youtu.be/ZdxwRkxv4HQ) | 13:25 | [`docker-health/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-health) |
 | [Docker volume vs bind mount vs tmpfs: what survives docker rm, and where volumes are stored, live](https://youtu.be/hnLIxnZuDto) | 18:29 | [`docker-volumes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-volumes) |
+| [Docker build secrets: a password in docker history (ARG vs ENV), fixed with --secret, live](https://youtu.be/_rAcm3fgyvg) | 16:52 | [`docker-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-env) |
 
 #### ☸️ Kubernetes errors, fixed live
 
