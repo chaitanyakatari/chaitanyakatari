@@ -16,6 +16,14 @@
 
 ### 🎬 On YouTube: real DevOps, shown live
 
+#### 🔴 Jenkins, zero to hero
+
+Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Install Jenkins in Docker (Mac, Linux, Windows): the setup wizard, every screen explained](https://youtu.be/i3IWgJeq7oc) | 10:41 | [`jenkins-install/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/jenkins-install) |
+
 #### 🐳 Docker, hands-on
 
 Docker from the ground up, each concept shown live. **[Watch all 13 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
