@@ -18,7 +18,7 @@
 
 #### 🐳 Docker, hands-on
 
-Docker from the ground up, each concept shown live. **[Watch all 12 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
+Docker from the ground up, each concept shown live. **[Watch all 13 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLXY_LJu1BrMY)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -34,6 +34,7 @@ Docker from the ground up, each concept shown live. **[Watch all 12 videos in th
 | [Docker Compose depends_on doesn't wait for the database: healthcheck and service_healthy, live](https://youtu.be/ZdxwRkxv4HQ) | 13:25 | [`docker-health/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-health) |
 | [Docker volume vs bind mount vs tmpfs: what survives docker rm, and where volumes are stored, live](https://youtu.be/hnLIxnZuDto) | 18:29 | [`docker-volumes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-volumes) |
 | [Docker build secrets: a password in docker history (ARG vs ENV), fixed with --secret, live](https://youtu.be/_rAcm3fgyvg) | 16:52 | [`docker-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-env) |
+| [Docker Compose tutorial: networks, volumes, .env and up --build, with 3 common mistakes fixed live](https://youtu.be/E4Xm3QnEZVI) | 17:10 | [`docker-compose/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose) |
 
 #### ☸️ Kubernetes errors, fixed live
 
