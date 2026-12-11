@@ -23,6 +23,7 @@ The terminal from your very first minute, every command and every beginner mista
 | Video | Length | Lab files |
 |---|---|---|
 | [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | 15:07 | [`terminal-mac/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-mac) |
+| [Terminal for beginners (Linux): you opened it a minute ago. What every word on that screen means](https://youtu.be/FKP6yKgg7t8) | 15:13 | [`terminal-linux/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-linux) |
 
 #### 🔴 Jenkins, zero to hero
 
