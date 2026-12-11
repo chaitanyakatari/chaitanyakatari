@@ -26,6 +26,7 @@ The terminal from your very first minute, every command and every beginner mista
 | [Terminal for beginners (Linux): you opened it a minute ago. What every word on that screen means](https://youtu.be/FKP6yKgg7t8) | 15:13 | [`terminal-linux/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-linux) |
 | [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/sgIIpN-QHHo) | 13:35 | [`terminal-commands/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-commands) |
 | [Files and folders from the terminal: mkdir, rmdir, and the rm mistake that deletes for real](https://youtu.be/qNCd5v0gkqg) | 10:45 | [`terminal-files/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-files) |
+| [PATH explained for beginners: why "command not found" happens, and the fix](https://youtu.be/A-Y2Ai6UHtI) | 9:39 | [`terminal-path/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-path) |
 
 #### 🔴 Jenkins, zero to hero
 
