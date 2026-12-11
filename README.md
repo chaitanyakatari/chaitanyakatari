@@ -16,6 +16,14 @@
 
 ### 🎬 On YouTube: real DevOps, shown live
 
+#### 💻 Terminal, zero to hero
+
+The terminal from your very first minute, every command and every beginner mistake shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLRy-DYMkM9BQ)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | 15:07 | [`terminal-mac/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-mac) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
