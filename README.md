@@ -24,6 +24,7 @@ The terminal from your very first minute, every command and every beginner mista
 |---|---|---|
 | [Terminal for beginners (Mac): you opened it a minute ago. What every word on that screen means](https://youtu.be/ShkhzqjFFII) | 15:07 | [`terminal-mac/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-mac) |
 | [Terminal for beginners (Linux): you opened it a minute ago. What every word on that screen means](https://youtu.be/FKP6yKgg7t8) | 15:13 | [`terminal-linux/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-linux) |
+| [Terminal commands for beginners: the 12 you'll type every single day](https://youtu.be/FFnGf1f9Esc) | 13:06 | [`terminal-commands/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-commands) |
 
 #### 🔴 Jenkins, zero to hero
 
