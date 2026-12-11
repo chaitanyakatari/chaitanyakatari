@@ -31,6 +31,7 @@ Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[
 | Video | Length | Lab files |
 |---|---|---|
 | [Install Jenkins in Docker (Mac, Linux, Windows): the setup wizard, every screen explained](https://youtu.be/i3IWgJeq7oc) | 10:41 | [`jenkins-install/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/jenkins-install) |
+| [Is Jenkins dead in 2026? What Jenkins is, and your first build](https://youtu.be/WJ1pfdhcOH0) | 9:00 | [`jenkins-first-build/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/jenkins-first-build) |
 
 #### 🐳 Docker, hands-on
 
