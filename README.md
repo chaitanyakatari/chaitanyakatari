@@ -55,6 +55,7 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | Video | Length | Lab files |
 |---|---|---|
 | [PostgreSQL in Docker for beginners: run it, connect with psql, keep your data](https://youtu.be/okxIU0BgYd8) | 25:22 | [`postgres-docker/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-docker) |
+| [psql for beginners: show tables, describe a table, switch database, exit](https://youtu.be/VQY5z9INyF4) | 18:30 | [`postgres-psql/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-psql) |
 
 #### 🔴 Jenkins, zero to hero
 
