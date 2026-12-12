@@ -72,6 +72,7 @@ JSON and YAML from day one: read any config file, every error from a real tool, 
 | Video | Length | Lab files |
 |---|---|---|
 | [YAML for beginners: the indent that broke my deploy, and how to read any config file](https://youtu.be/xrnxrEqQm9c) | 18:31 | [`yaml-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/yaml-basics) |
+| [YAML lists vs maps: the dash that changes everything (Kubernetes and Docker Compose)](https://youtu.be/8CuvwOYRj5M) | 12:05 | [`yaml-lists/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/yaml-lists) |
 
 #### 🔴 Jenkins, zero to hero
 
