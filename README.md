@@ -65,6 +65,14 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 |---|---|---|
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | 15:25 | [`vim-exit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-exit) |
 
+#### 🟣 JSON and YAML, zero to hero
+
+JSON and YAML from day one: read any config file, every error from a real tool, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLEXpq24IeeY4)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [YAML for beginners: the indent that broke my deploy, and how to read any config file](https://youtu.be/xrnxrEqQm9c) | 18:31 | [`yaml-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/yaml-basics) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
