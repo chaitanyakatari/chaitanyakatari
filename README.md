@@ -48,6 +48,14 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [What is Git and GitHub? Git for beginners: your first commit, step by step](https://youtu.be/gydYFA07N0E) | 26:41 | [`git-first-commit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-first-commit) |
 | [How to undo in Git: undo a commit, git add, or a changed file (reset vs revert vs restore)](https://youtu.be/DBMGUpv1XE8) | 12:47 | [`git-undo/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-undo) |
 
+#### 🐘 PostgreSQL, zero to hero
+
+PostgreSQL from day one: run it in Docker, connect with psql, keep your data, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLboHyK38fnVI)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [PostgreSQL in Docker for beginners: run it, connect with psql, keep your data](https://youtu.be/okxIU0BgYd8) | 25:22 | [`postgres-docker/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-docker) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
