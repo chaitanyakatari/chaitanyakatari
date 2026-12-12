@@ -66,6 +66,7 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | Video | Length | Lab files |
 |---|---|---|
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | 15:25 | [`vim-exit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-exit) |
+| [Vim modes for beginners: normal, insert and visual, and moving around (h j k l)](https://youtu.be/3_LiMOqLUCY) | 12:30 | [`vim-modes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-modes) |
 
 #### 🔴 Jenkins, zero to hero
 
