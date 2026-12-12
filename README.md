@@ -28,6 +28,7 @@ The terminal from your very first minute, every command and every beginner mista
 | [Files and folders from the terminal: mkdir, rmdir, and the rm mistake that deletes for real](https://youtu.be/qNCd5v0gkqg) | 10:45 | [`terminal-files/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-files) |
 | [PATH explained for beginners: why "command not found" happens, and the fix](https://youtu.be/A-Y2Ai6UHtI) | 9:39 | [`terminal-path/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-path) |
 | [Homebrew for beginners: install anything from the terminal (and what brew really did)](https://youtu.be/BpJbM5E08BI) | 9:07 | [`terminal-homebrew/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-homebrew) |
+| [Terminal for beginners, full course: zero to hero (Mac, Linux, Windows)](https://youtu.be/9FOO7T1tOFM) | 59:43 | all five lessons in one video |
 
 #### 🐧 Linux command line, zero to hero
 
