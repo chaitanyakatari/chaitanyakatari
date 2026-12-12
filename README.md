@@ -69,6 +69,7 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | 15:25 | [`vim-exit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-exit) |
 | [Vim modes for beginners: normal, insert and visual, and moving around (h j k l)](https://youtu.be/3_LiMOqLUCY) | 12:30 | [`vim-modes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-modes) |
 | [Vim copy and paste for beginners: yy, dd, p, and undo with u](https://youtu.be/xJe38klrkU0) | 9:55 | [`vim-edit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-edit) |
+| [Vim search and replace for beginners: /, n and :%s](https://youtu.be/9wxVi0W3cs4) | 9:41 | [`vim-search/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-search) |
 
 #### 🐚 Bash scripting, zero to hero
 
