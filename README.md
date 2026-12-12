@@ -77,6 +77,14 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 |---|---|---|
 | [Bash scripting for beginners: your first script, and the Permission denied fix](https://youtu.be/CyiKBypHf1U) | 17:21 | [`bash-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-first) |
 
+#### 🔑 SSH, zero to hero
+
+SSH from day one: log in to a real server, make a key, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQZ0yCk_kYFY)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | 21:05 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
