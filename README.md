@@ -29,6 +29,15 @@ The terminal from your very first minute, every command and every beginner mista
 | [PATH explained for beginners: why "command not found" happens, and the fix](https://youtu.be/A-Y2Ai6UHtI) | 9:39 | [`terminal-path/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-path) |
 | [Homebrew for beginners: install anything from the terminal (and what brew really did)](https://youtu.be/BpJbM5E08BI) | 9:07 | [`terminal-homebrew/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/terminal-homebrew) |
 
+#### 🐧 Linux command line, zero to hero
+
+The Linux command line from day one, every command run for real on an Ubuntu server, the mistakes everyone makes, and the fix. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLaDD5DtTtLZQ)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Linux command line for beginners: your first 15 commands, run for real](https://youtu.be/EFhRZ_BSyfo) | 23:32 | none needed |
+| [Find files and text on Linux: find and grep for beginners](https://youtu.be/khdR2h1zA4k) | 15:24 | [`linux-find/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/linux-find) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
