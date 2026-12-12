@@ -69,6 +69,14 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | [How to exit Vim (for beginners): get OUT, then make your first edit](https://youtu.be/mi4LfFqZNe0) | 15:25 | [`vim-exit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-exit) |
 | [Vim modes for beginners: normal, insert and visual, and moving around (h j k l)](https://youtu.be/3_LiMOqLUCY) | 12:30 | [`vim-modes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-modes) |
 
+#### 🐚 Bash scripting, zero to hero
+
+Bash scripting from an empty file: write a script, run it, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLHr1qNEwLhJc)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Your first Bash script: write it, run it, fix it (Permission denied, command not found)](https://youtu.be/CyiKBypHf1U) | 17:21 | [`bash-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-first) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
