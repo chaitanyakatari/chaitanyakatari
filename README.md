@@ -48,6 +48,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [What is Git and GitHub? Git for beginners: your first commit, step by step](https://youtu.be/gydYFA07N0E) | 26:41 | [`git-first-commit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-first-commit) |
 | [How to undo in Git: undo a commit, git add, or a changed file (reset vs revert vs restore)](https://youtu.be/DBMGUpv1XE8) | 12:47 | [`git-undo/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-undo) |
 | [Git branches for beginners: create, switch, rename, delete (local and remote)](https://youtu.be/O_r7qLlUDZI) | 11:16 | [`git-branches/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-branches) |
+| [git push, pull and fetch explained: "failed to push some refs" fixed live](https://youtu.be/ucI37YCaAGY) | 10:30 | [`git-remote/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-remote) |
 
 #### 🐘 PostgreSQL, zero to hero
 
