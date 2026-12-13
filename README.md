@@ -81,6 +81,9 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 | Video | Length | Lab files |
 |---|---|---|
 | [Bash scripting for beginners: your first script, and the Permission denied fix](https://youtu.be/CyiKBypHf1U) | 17:21 | [`bash-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-first) |
+| [Bash variables and quotes for beginners: why name = ck says command not found](https://youtu.be/MXNtsHahCFM) | 13:40 | [`bash-vars/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-vars) |
+| [Bash if statements for beginners: check if a file exists, compare text and numbers](https://youtu.be/KyYVJb_AfS0) | 14:09 | [`bash-if/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-if) |
+| [Bash for and while loops for beginners: loop over files and read a file line by line](https://youtu.be/DjHxv89NDPM) | 14:28 | [`bash-loops/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-loops) |
 
 #### 🔑 SSH, zero to hero
 
