@@ -96,6 +96,8 @@ SSH from day one: log in to a real server, make a key, and every beginner mistak
 | Video | Length | Lab files |
 |---|---|---|
 | [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | 21:05 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login) |
+| [SSH config file explained: stop typing ssh -p 2222 user@host (and ssh-agent for passphrases)](https://youtu.be/4OEfMkQZ1zE) | 15:07 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login#video-2-the-config-file-so-ssh-server-works) |
+| [scp and rsync for beginners: copy files to and from a server (and the mistakes everyone makes)](https://youtu.be/72v-zrUlHOc) | 11:43 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login#video-3-copy-files-with-scp-and-rsync) |
 
 #### 🔴 Jenkins, zero to hero
 
