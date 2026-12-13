@@ -50,6 +50,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [Git branches for beginners: create, switch, rename, delete (local and remote)](https://youtu.be/O_r7qLlUDZI) | 11:16 | [`git-branches/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-branches) |
 | [git push, pull and fetch explained: "failed to push some refs" fixed live](https://youtu.be/ucI37YCaAGY) | 10:30 | [`git-remote/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-remote) |
 | [How to resolve a Git merge conflict (and git merge --abort), for beginners](https://youtu.be/qk4PQYrF4WA) | 8:24 | [`git-merge/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-merge) |
+| [git rebase vs merge for beginners: the same branches joined both ways](https://youtu.be/VgqNGgZpKxA) | 7:38 | [`git-rebase/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-rebase) |
 
 #### 🐘 PostgreSQL, zero to hero
 
