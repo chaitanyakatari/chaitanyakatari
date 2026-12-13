@@ -71,6 +71,8 @@ Vim from your very first minute: get out, make a real edit, and every beginner m
 | [Vim modes for beginners: normal, insert and visual, and moving around (h j k l)](https://youtu.be/3_LiMOqLUCY) | 12:30 | [`vim-modes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-modes) |
 | [Vim copy and paste for beginners: yy, dd, p, and undo with u](https://youtu.be/xJe38klrkU0) | 9:55 | [`vim-edit/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-edit) |
 | [Vim search and replace for beginners: /, n and :%s](https://youtu.be/9wxVi0W3cs4) | 9:41 | [`vim-search/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-search) |
+| [Vim swap file E325 ATTENTION explained (and E45 readonly, E212 can't open file for writing)](https://youtu.be/X-NbG3je1Gc) | 10:51 | [`vim-swap/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-swap) |
+| [vimrc for beginners: line numbers, colours and search highlight in Vim, every time](https://youtu.be/Y6_rPLrj3Z4) | 7:13 | [`vim-rc/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/vim-rc) |
 
 #### 🐚 Bash scripting, zero to hero
 
