@@ -51,6 +51,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [git push, pull and fetch explained: "failed to push some refs" fixed live](https://youtu.be/ucI37YCaAGY) | 10:30 | [`git-remote/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-remote) |
 | [How to resolve a Git merge conflict (and git merge --abort), for beginners](https://youtu.be/qk4PQYrF4WA) | 8:24 | [`git-merge/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-merge) |
 | [git rebase vs merge for beginners: the same branches joined both ways](https://youtu.be/VgqNGgZpKxA) | 7:38 | [`git-rebase/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-rebase) |
+| [Git SSH keys for beginners: Permission denied (publickey) fixed live](https://youtu.be/-5xqrNS_WJc) | 7:37 | [`git-ssh/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-ssh) |
 
 #### 🐘 PostgreSQL, zero to hero
 
