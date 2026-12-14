@@ -88,6 +88,8 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 | [Bash variables and quotes for beginners: why name = ck says command not found](https://youtu.be/MXNtsHahCFM) | 13:40 | [`bash-vars/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-vars) |
 | [Bash if statements for beginners: check if a file exists, compare text and numbers](https://youtu.be/KyYVJb_AfS0) | 14:09 | [`bash-if/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-if) |
 | [Bash for and while loops for beginners: loop over files and read a file line by line](https://youtu.be/DjHxv89NDPM) | 14:28 | [`bash-loops/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-loops) |
+| [Bash script arguments and exit codes: $1, $@, $? and set -e](https://youtu.be/J7w47TVNr6E) | 18:54 | [`bash-args/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-args) |
+| [Cron job not running? crontab -e explained, with the log, PATH and % fixes](https://youtu.be/T8nOJRPX-nc) | 28:44 | [`bash-cron/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/bash-cron) |
 
 #### 🔑 SSH, zero to hero
 
