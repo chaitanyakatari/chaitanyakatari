@@ -38,6 +38,11 @@ The Linux command line from day one, every command run for real on an Ubuntu ser
 |---|---|---|
 | [Linux command line for beginners: your first 15 commands, run for real](https://youtu.be/EFhRZ_BSyfo) | 23:32 | none needed |
 | [Find files and text on Linux: find and grep for beginners](https://youtu.be/khdR2h1zA4k) | 15:24 | [`linux-find/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/linux-find) |
+| [Linux file permissions for beginners: Permission denied, rwx and chmod](https://youtu.be/3FOBmiydtE8) | 13:57 | [`linux-perms/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/linux-perms) |
+| [Linux users, groups and sudo for beginners: whoami, id, adduser, usermod -aG](https://youtu.be/Baywujy1gzw) | 11:27 | none needed |
+| [Linux processes for beginners: ps, top, kill, and Ctrl+C vs Ctrl+Z](https://youtu.be/P_B4A7lSSxU) | 9:07 | none needed |
+| [Linux services for beginners: systemctl start, stop, enable, and why a service failed](https://youtu.be/_9HO_W0Ypks) | 8:52 | none needed |
+| [Linux networking for beginners: ip, ping, dig, ss, curl, and why a connection fails](https://youtu.be/jNr8DUUATEc) | 9:03 | none needed |
 
 #### 🌱 Git, zero to hero
 
@@ -52,6 +57,9 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [How to resolve a Git merge conflict (and git merge --abort), for beginners](https://youtu.be/qk4PQYrF4WA) | 8:24 | [`git-merge/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-merge) |
 | [git rebase vs merge for beginners: the same branches joined both ways](https://youtu.be/VgqNGgZpKxA) | 7:38 | [`git-rebase/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-rebase) |
 | [Git SSH keys for beginners: Permission denied (publickey) fixed live](https://youtu.be/-5xqrNS_WJc) | 7:37 | [`git-ssh/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-ssh) |
+| [Git detached HEAD explained: how you got there, and how to get your commits back](https://youtu.be/eOPRkDH6SRc) | 7:49 | [`git-detached/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-detached) |
+| [git push rejected (non-fast-forward)? The word in brackets tells you why: 5 causes, fixed live](https://youtu.be/wERxdqBJtF0) | 10:14 | [`git-pushrefs/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-pushrefs) |
+| [.gitignore not working? The file is already tracked: git rm --cached](https://youtu.be/mmYQy-HwNac) | 7:51 | [`git-ignore/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-ignore) |
 
 #### 🐘 PostgreSQL, zero to hero
 
