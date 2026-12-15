@@ -91,6 +91,20 @@ JSON and YAML for complete beginners: read any config file, and fix the mistakes
 | [zsh: no matches found with jq? Pull any value out of JSON, the right way](https://youtu.be/qH2-3dCSOaM) | 9:29 | [`jq-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/jq-basics) |
 | [Edit YAML from the terminal with yq (and why it dropped my quotes)](https://youtu.be/K-e5JUwHhpk) | 8:57 | [`yq-basics/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/yq-basics) |
 
+#### 🌐 curl and HTTP, zero to hero
+
+curl and HTTP from your terminal: talk to an API and read what it says back, every status code and curl error shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLY68K8Xklyg8)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [curl command explained: talk to an API from your terminal, and read what it says back](https://youtu.be/Uv6G2jUtBVs) | 15:19 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-1-curl-command-explained) |
+| [HTTP status codes explained with curl: 200, 201, 301, 400, 401, 403, 404, 405, 500](https://youtu.be/jlfGl3ccZN8) | 9:15 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-2-http-status-codes) |
+| [curl POST JSON for beginners: -X POST, -H Content-Type and -d (and the 415 and 400 you'll hit)](https://youtu.be/DCwOy7ms6iU) | 9:09 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-3-post-json) |
+| [curl Bearer token for beginners: -H "Authorization: Bearer", 401 vs 403, and curl -u](https://youtu.be/6sdj_cQ8tlU) | 8:57 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-4-tokens-and-basic-auth) |
+| [What does curl -fsSL mean? curl -L, -v, -o, -O and -s for beginners](https://youtu.be/aHrkhU_tqdQ) | 8:09 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-5-curl-flags) |
+| [curl errors explained: (7) Failed to connect, (6) Could not resolve host, (28), (60) SSL](https://youtu.be/MMqui4plsuU) | 9:28 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#video-6-curl-errors) |
+| [curl tutorial for beginners, full course: APIs, status codes, POST JSON, tokens, errors](https://youtu.be/bFNBDj7lpjA) | 54:56 | [`http-curl/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/http-curl#the-full-course-all-six-lessons-in-one-video) |
+
 #### 🐚 Bash scripting, zero to hero
 
 Bash scripting from an empty file: write a script, run it, and every beginner mistake shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLHr1qNEwLhJc)**
