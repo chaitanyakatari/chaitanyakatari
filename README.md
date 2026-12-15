@@ -72,6 +72,7 @@ PostgreSQL from day one: run it in Docker, connect with psql, keep your data, an
 | [SQL for beginners on PostgreSQL: UPDATE without WHERE, quotes, and how to undo with ROLLBACK](https://youtu.be/P6SzM2hcSn8) | 12:48 | [`postgres-sql/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-sql) |
 | [Why did my SQL JOIN drop a row? INNER vs LEFT JOIN on PostgreSQL](https://youtu.be/WQi7T4W8-3w) | 11:03 | [`postgres-joins/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-joins) |
 | [psql: role "root" does not exist in Docker? PostgreSQL users, roles and passwords](https://youtu.be/LWTPqgWd6tY) | 13:12 | [`postgres-users/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-users) |
+| [Dropped a table by mistake? Back up and restore PostgreSQL in Docker with pg_dump](https://youtu.be/NALZ-UBNaBs) | 11:04 | [`postgres-psql/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/postgres-psql#video-6-back-up-and-restore-with-pg_dump) |
 
 #### 📝 Vim for beginners
 
@@ -135,6 +136,8 @@ Make from day one: one word to build, test and run a project, and every Makefile
 |---|---|---|
 | [Makefile for beginners: one word to build, test and run your project](https://youtu.be/paeepMmHOgc) | 17:51 | [`make-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-first) |
 | [Makefile:2: \*\*\* missing separator. Stop. Tabs vs spaces, fixed for good](https://youtu.be/RtQKID4FrsM) | 13:13 | [`make-separator/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-separator) |
+| [make: \*\*\* No rule to make target: what it means, and every common cause](https://youtu.be/HDeM8HO3dNs) | 14:05 | [`make-norule/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-norule) |
+| [make: Nothing to be done for 'all'? How make decides what to rebuild](https://youtu.be/wiCJwstvEqI) | 12:37 | [`make-uptodate/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-uptodate) |
 
 #### 🔑 SSH, zero to hero
 
@@ -145,6 +148,15 @@ SSH from day one: log in to a real server, make a key, and every beginner mistak
 | [SSH for beginners: log in to a server with a key, not a password](https://youtu.be/ePiMCSEu0mU) | 21:05 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login) |
 | [SSH config file explained: stop typing ssh -p 2222 user@host (and ssh-agent for passphrases)](https://youtu.be/4OEfMkQZ1zE) | 15:07 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login#video-2-the-config-file-so-ssh-server-works) |
 | [scp and rsync for beginners: copy files to and from a server (and the mistakes everyone makes)](https://youtu.be/72v-zrUlHOc) | 11:43 | [`ssh-first-login/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/ssh-first-login#video-3-copy-files-with-scp-and-rsync) |
+
+#### 🐍 Python for DevOps
+
+Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [error: externally-managed-environment? Fix pip with a Python venv (Linux, Mac, Windows)](https://youtu.be/EggcNOnATTw) | 10:43 | [`python-venv/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-venv) |
+| [Python for DevOps: read JSON and YAML files, and run shell commands with subprocess](https://youtu.be/9dFAAthFtnI) | 10:41 | [`python-files/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-files) |
 
 #### 🔴 Jenkins, zero to hero
 
