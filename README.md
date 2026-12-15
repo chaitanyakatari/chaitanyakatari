@@ -167,6 +167,19 @@ Docker from the ground up, each concept shown live. **[Watch all 13 videos in th
 | [Docker build secrets: a password in docker history (ARG vs ENV), fixed with --secret, live](https://youtu.be/_rAcm3fgyvg) | 16:52 | [`docker-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-env) |
 | [Docker Compose tutorial: networks, volumes, .env and up --build, with 3 common mistakes fixed live](https://youtu.be/E4Xm3QnEZVI) | 17:10 | [`docker-compose/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose) |
 
+#### 🧩 Docker Compose, zero to hero
+
+Docker Compose from one file: a real app, database and web server, every command run for real, and the errors you will hit, fixed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLTIGvTBwito8)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Docker Compose for beginners: a real app + database + web server from one file](https://youtu.be/3QGx7mp-tJ8) | 9:10 | [`docker-compose-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-first) |
+| [docker compose up, down, logs, exec: the commands you'll use every day](https://youtu.be/dJnzuENpE3w) | 7:49 | [`docker-compose-up/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-up) |
+| [Docker Compose volumes: why your database data vanished, and how to keep it](https://youtu.be/nsUSDFVthrk) | 7:08 | [`docker-compose-volumes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-volumes) |
+| [Docker Compose networking: use the service name, not localhost ("connection refused" fixed)](https://youtu.be/ciXNrjACAGI) | 7:01 | [`docker-compose-network/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-network) |
+| [Docker Compose environment variables: .env, env_file and environment explained](https://youtu.be/MhuCUXupYzg) | 7:35 | [`docker-compose-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-env) |
+| [depends_on vs healthcheck: make Docker Compose wait for the database](https://youtu.be/GqMhwPy95M0) | 5:28 | [`docker-compose-wait/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-wait) |
+
 #### ☸️ Kubernetes errors, fixed live
 
 One Kubernetes error per video, its real causes reproduced on a real cluster and fixed live. **[Watch all 17 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLdj84NbgQpm8)**
