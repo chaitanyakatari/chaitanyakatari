@@ -170,6 +170,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 | Video | Length | Lab files |
 |---|---|---|
 | [Why does my Docker container have a 172.17 IP? IP addresses explained (private vs public)](https://youtu.be/Qwc3RV8d-dk) | 11:35 | [`networking-ip/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-ip) |
+| [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) | 13:39 | [`networking-localhost/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-localhost) |
 
 #### 🔍 Regex, zero to hero
 
