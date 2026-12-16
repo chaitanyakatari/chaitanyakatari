@@ -171,6 +171,15 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 |---|---|---|
 | [Why does my Docker container have a 172.17 IP? IP addresses explained (private vs public)](https://youtu.be/Qwc3RV8d-dk) | 11:35 | [`networking-ip/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-ip) |
 
+#### 🔍 Regex, zero to hero
+
+Regular expressions from day one, on a real Linux terminal with grep: find, match and pull out anything in any file, every output real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLVvmFBEuIeyE)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Regex for beginners: find anything in any file with grep](https://youtu.be/awL9LntMaY0) | 7:40 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-1-your-first-regex-with-grep) |
+| [grep -E for beginners: extract emails, dates, phone numbers and IP addresses with regex](https://youtu.be/0PuxGEpoNxk) | 5:58 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-2-extract-data-with-grep--e) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
