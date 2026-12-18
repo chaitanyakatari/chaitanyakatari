@@ -43,6 +43,7 @@ The Linux command line from day one, every command run for real on an Ubuntu ser
 | [Linux processes for beginners: ps, top, kill, and Ctrl+C vs Ctrl+Z](https://youtu.be/P_B4A7lSSxU) | 9:07 | none needed |
 | [Linux services for beginners: systemctl start, stop, enable, and why a service failed](https://youtu.be/_9HO_W0Ypks) | 8:52 | none needed |
 | [Linux networking for beginners: ip, ping, dig, ss, curl, and why a connection fails](https://youtu.be/jNr8DUUATEc) | 9:03 | none needed |
+| [Linux full course for beginners: run a real server, from first command to a 2 a.m. outage](https://youtu.be/2P8AxzvnKP4) | 3:52:54 | the full course, 18 parts in one video |
 
 #### 🌱 Git, zero to hero
 
