@@ -240,6 +240,14 @@ Docker Compose from one file: a real app, database and web server, every command
 | [Docker Compose environment variables: .env, env_file and environment explained](https://youtu.be/MhuCUXupYzg) | 7:35 | [`docker-compose-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-env) |
 | [depends_on vs healthcheck: make Docker Compose wait for the database](https://youtu.be/GqMhwPy95M0) | 5:28 | [`docker-compose-wait/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-wait) |
 
+#### 🟥 Redis, zero to hero
+
+Redis from zero: run it in Docker the safe way, then keys, types and expiry, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Could not connect to Redis at 127.0.0.1:6379? Run Redis in Docker, the right way](https://youtu.be/dlT6KEOFhvk) | 11:45 | [`redis-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-first) |
+
 #### 🟩 Nginx, zero to hero
 
 Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)**
