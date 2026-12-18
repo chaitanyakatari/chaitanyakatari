@@ -274,6 +274,7 @@ Kubernetes from your first command: pods, Deployments and Services on a real clu
 | [What is Kubernetes? Pods, Deployments and Services on a real cluster, for beginners](https://youtu.be/gQ5TEMupwCA) | 8:00 | [`kubernetes-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-first) |
 | [Install Kubernetes on your laptop with kind: your first cluster, and localhost:8080 refused fixed](https://youtu.be/KN_nE2V2RSM) | 7:26 | [`kubernetes-kind/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-kind) |
 | [Pod vs Deployment vs ReplicaSet in Kubernetes: who owns your pods, shown on a real cluster](https://youtu.be/B6ekVSLUNlQ) | 8:46 | [`kubernetes-pods/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-pods) |
+| [ClusterIP vs NodePort vs LoadBalancer in Kubernetes: shown live, and EXTERNAL-IP pending explained](https://youtu.be/IxbfeeDznAc) | 10:23 | [`kubernetes-services/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-services) |
 
 #### ☸️ Kubernetes errors, fixed live
 
