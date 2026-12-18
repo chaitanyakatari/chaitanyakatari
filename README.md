@@ -186,6 +186,8 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 | [Regex for beginners: find anything in any file with grep](https://youtu.be/awL9LntMaY0) | 7:40 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-1-your-first-regex-with-grep) |
 | [grep -E for beginners: extract emails, dates, phone numbers and IP addresses with regex](https://youtu.be/0PuxGEpoNxk) | 5:58 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-2-extract-data-with-grep--e) |
 | [grep OR, groups and NOT: match this or that, whole words, and lines that don't contain a word](https://youtu.be/Hye93cxhUpA) | 5:35 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-3-or-groups-and-not) |
+| [sed for beginners: find and replace, delete lines, and capture groups (sed s///g, -n p, \1, -i)](https://youtu.be/H-n8BMIabGc) | 5:31 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-4-find-and-replace-with-sed) |
+| [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ) | 6:22 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-5-mac-vs-linux-regex-errors) |
 
 #### 🔴 Jenkins, zero to hero
 
