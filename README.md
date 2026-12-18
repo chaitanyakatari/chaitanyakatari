@@ -240,6 +240,14 @@ Docker Compose from one file: a real app, database and web server, every command
 | [Docker Compose environment variables: .env, env_file and environment explained](https://youtu.be/MhuCUXupYzg) | 7:35 | [`docker-compose-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-env) |
 | [depends_on vs healthcheck: make Docker Compose wait for the database](https://youtu.be/GqMhwPy95M0) | 5:28 | [`docker-compose-wait/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-wait) |
 
+#### 🟩 Nginx, zero to hero
+
+Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | 14:01 | [`nginx-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-first) |
+
 #### ☸️ Kubernetes, zero to hero
 
 Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
