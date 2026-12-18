@@ -261,6 +261,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | Video | Length | Lab files |
 |---|---|---|
 | [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | 14:01 | [`nginx-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-first) |
+| [Nginx 502 Bad Gateway: every cause, fixed live (Docker, proxy_pass, localhost, timeouts)](https://youtu.be/ndIYcoMLifo) | 15:02 | [`nginx-502/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-502) |
 
 #### ☸️ Kubernetes, zero to hero
 
