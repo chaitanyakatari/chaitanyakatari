@@ -248,6 +248,7 @@ Redis from zero: run it in Docker the safe way, then keys, types and expiry, eve
 | Video | Length | Lab files |
 |---|---|---|
 | [Could not connect to Redis at 127.0.0.1:6379? Run Redis in Docker, the right way](https://youtu.be/dlT6KEOFhvk) | 11:45 | [`redis-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-first) |
+| [Redis: see every key, count them, delete them (and why KEYS * can stall a server)](https://youtu.be/c7u0nWcc5T0) | 10:21 | [`redis-keys/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-keys) |
 
 #### 🟩 Nginx, zero to hero
 
