@@ -240,6 +240,14 @@ Docker Compose from one file: a real app, database and web server, every command
 | [Docker Compose environment variables: .env, env_file and environment explained](https://youtu.be/MhuCUXupYzg) | 7:35 | [`docker-compose-env/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-env) |
 | [depends_on vs healthcheck: make Docker Compose wait for the database](https://youtu.be/GqMhwPy95M0) | 5:28 | [`docker-compose-wait/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/docker-compose-wait) |
 
+#### ☸️ Kubernetes, zero to hero
+
+Kubernetes from your first command: pods, Deployments and Services on a real cluster, every kubectl command typed live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLKmsqjTqfT5Q)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [What is Kubernetes? Pods, Deployments and Services on a real cluster, for beginners](https://youtu.be/gQ5TEMupwCA) | 8:00 | [`kubernetes-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-first) |
+
 #### ☸️ Kubernetes errors, fixed live
 
 One Kubernetes error per video, its real causes reproduced on a real cluster and fixed live. **[Watch all 17 videos in the playlist ▶](https://www.youtube.com/playlist?list=PLdj84NbgQpm8)**
