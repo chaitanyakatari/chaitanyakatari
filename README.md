@@ -173,6 +173,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 | [localhost vs 127.0.0.1 vs 0.0.0.0: why your app works locally but not in Docker](https://youtu.be/EK-KNtR7OcY) | 13:39 | [`networking-localhost/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-localhost) |
 | [What is DNS? How a name becomes an IP, and why /etc/hosts wins (shown with containers)](https://youtu.be/Eio5Z4abfOo) | 15:15 | [`networking-dns/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-dns) |
 | [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/9oHtij_uHcU) | 15:05 | [`networking-subnet/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-subnet) |
+| [NAT and port forwarding explained: build a router with Docker and iptables (MASQUERADE, DNAT, -p)](https://youtu.be/bDt34yVdeTk) | 20:23 | [`networking-nat/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-nat) |
 
 #### 🔍 Regex, zero to hero
 
