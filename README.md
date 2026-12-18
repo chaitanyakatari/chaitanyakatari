@@ -245,7 +245,7 @@ Docker Compose from one file: a real app, database and web server, every command
 
 #### 🟥 Redis, zero to hero
 
-Redis from zero: run it in Docker the safe way, then keys, types and expiry, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)**
+**Course complete: 6 lessons.** Redis from zero: run it in Docker the safe way, then keys, types, expiry, a cache in front of a slow app, and data that survives the container, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLYfERCSxRl2I)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -254,6 +254,7 @@ Redis from zero: run it in Docker the safe way, then keys, types and expiry, eve
 | [Redis data types in 10 minutes: strings, lists, hashes, sets and sorted sets](https://youtu.be/_1OlNS0Af64) | 9:12 | [`redis-types/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-types) |
 | [Redis EXPIRE and TTL: keys that delete themselves (TTL -1 vs -2 explained)](https://youtu.be/5Vq8MmFHLrM) | 7:34 | [`redis-expire/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-expire) |
 | [Why your app is slow, and the Redis cache that fixes it (measured)](https://youtu.be/eMd4PzRUmEI) | 10:58 | [`redis-cache/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-cache) |
+| [Where did my Redis data go? Docker volumes, RDB, AOF and the MISCONF error](https://youtu.be/UnPzClan3zg) | 12:35 | [`redis-persist/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/redis-persist) |
 
 #### 🟩 Nginx, zero to hero
 
