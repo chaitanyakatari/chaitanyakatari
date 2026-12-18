@@ -190,6 +190,14 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 | [sed -i "invalid command code" and grep -P "invalid option -- P" on a Mac: Mac vs Linux regex, fixed](https://youtu.be/25QOo9y0cRQ) | 6:22 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-5-mac-vs-linux-regex-errors) |
 | [Greedy vs lazy regex: why .* matches too much and how to stop at the first match (\K, lookahead)](https://youtu.be/8YTE5pTGtPI) | 4:37 | [`regex/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/regex#video-6-greedy-vs-lazy) |
 
+#### 🔥 Prometheus and Grafana, zero to hero
+
+Monitoring from zero: Prometheus collects the numbers, Grafana draws them, running on your own laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)**
+
+| Video | Length | Lab files |
+|---|---|---|
+| [Prometheus and Grafana for beginners: what they do, running in 10 minutes (Docker Compose)](https://youtu.be/EC7MTr9Loy8) | 13:19 | [`prometheus-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-first) |
+
 #### 🔴 Jenkins, zero to hero
 
 Jenkins from scratch for beginners, every step shown live on a real Jenkins. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLdHoDHKVmHmE)**
