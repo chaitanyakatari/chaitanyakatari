@@ -61,6 +61,7 @@ Git from day one, every command run for real: commits, undo, and the mistakes ev
 | [Git detached HEAD explained: how you got there, and how to get your commits back](https://youtu.be/eOPRkDH6SRc) | 7:49 | [`git-detached/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-detached) |
 | [git push rejected (non-fast-forward)? The word in brackets tells you why: 5 causes, fixed live](https://youtu.be/wERxdqBJtF0) | 10:14 | [`git-pushrefs/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-pushrefs) |
 | [.gitignore not working? The file is already tracked: git rm --cached](https://youtu.be/mmYQy-HwNac) | 7:51 | [`git-ignore/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-ignore) |
+| [warning: LF will be replaced by CRLF: what it means, and how to fix it for good (Git line endings)](https://youtu.be/oqDzv7zIpJQ) | 6:30 | [`git-line-endings/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-line-endings) |
 | [Git and GitHub full course for beginners: 4 hours, first commit to pull requests, all run live](https://youtu.be/mGFCq0g_Ltk) | 4:08:18 | the full course, 13 parts in one video: [`git-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/git-full-course) |
 
 #### 🐘 PostgreSQL, zero to hero
