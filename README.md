@@ -141,6 +141,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | [Makefile:2: \*\*\* missing separator. Stop. Tabs vs spaces, fixed for good](https://youtu.be/RtQKID4FrsM) | 13:13 | [`make-separator/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-separator) |
 | [make: \*\*\* No rule to make target: what it means, and every common cause](https://youtu.be/HDeM8HO3dNs) | 14:05 | [`make-norule/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-norule) |
 | [make: Nothing to be done for 'all'? How make decides what to rebuild](https://youtu.be/wiCJwstvEqI) | 12:37 | [`make-uptodate/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-uptodate) |
+| [What is .PHONY in a Makefile? The day make test did nothing](https://youtu.be/-OlJ-JkJoDc) | 9:35 | [`make-phony/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-phony) |
 
 #### 🔑 SSH, zero to hero
 
