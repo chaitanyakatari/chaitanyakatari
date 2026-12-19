@@ -261,7 +261,7 @@ Docker Compose from one file: a real app, database and web server, every command
 
 #### 🟩 Nginx, zero to hero
 
-Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)**
+Nginx from zero: a web server and a reverse proxy in real containers, every command and every error real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLB8rV0GJ_l_g)** **Full course: 74 min: [watch ▶](https://youtu.be/kYdG5mP6m4I)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -271,6 +271,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [Nginx reverse proxy in Docker Compose: proxy_pass, the trailing slash trap, headers, load balancing](https://youtu.be/LvlWgyDDxvM) | 11:33 | [`nginx-proxy/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-proxy) |
 | [Nginx 403 Forbidden: every common cause, fixed live (permissions, index, deny rules)](https://youtu.be/BNwzP_XoL8I) | 10:51 | [`nginx-403/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-403) |
 | [HTTPS on Nginx for beginners: self-signed certificate, listen 443 ssl, redirect HTTP to HTTPS](https://youtu.be/ZdsCpvT_P40) | 11:20 | [`nginx-https/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-https) |
+| [Nginx full course for beginners: zero to hero (config, reverse proxy, HTTPS, 502 and 403)](https://youtu.be/kYdG5mP6m4I) | 1:13:45 | the full course, all six lessons in one video: [`nginx-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-full-course) |
 
 #### ☸️ Kubernetes, zero to hero
 
