@@ -133,7 +133,7 @@ Bash scripting from an empty file: write a script, run it, and every beginner mi
 
 #### 🔨 Makefile, zero to hero
 
-Make from day one: one word to build, test and run a project, and every Makefile error shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQYU4BGFTx_s)**
+Make from day one: one word to build, test and run a project, and every Makefile error shown live and fixed. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLQYU4BGFTx_s)** **Full course: 86 min: [watch ▶](https://youtu.be/AdKGgFfqktQ)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -144,6 +144,7 @@ Make from day one: one word to build, test and run a project, and every Makefile
 | [What is .PHONY in a Makefile? The day make test did nothing](https://youtu.be/-OlJ-JkJoDc) | 9:35 | [`make-phony/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-phony) |
 | [Makefile variables: make run PORT=8080, = vs ?= vs :=, and why cd doesn't stick](https://youtu.be/8KR-gMEMLZw) | 10:45 | [`make-vars/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-vars) |
 | [make help: a self-documenting Makefile for a Python and Docker project](https://youtu.be/wgPB9TtQ4yU) | 9:17 | [`make-project/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/make-project) |
+| [Makefile full course for beginners: zero to hero (make, targets, .PHONY, variables, make help)](https://youtu.be/AdKGgFfqktQ) | 1:26:31 | the full course, all seven lessons in one video: [`makefile-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/makefile-full-course) |
 
 #### 🔑 SSH, zero to hero
 
