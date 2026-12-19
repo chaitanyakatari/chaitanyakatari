@@ -161,7 +161,7 @@ SSH from day one: log in to a real server, make a key, and every beginner mistak
 
 #### 🐍 Python for DevOps
 
-Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)**
+Python for DevOps from day one: venv and pip, reading JSON and YAML files, and running shell commands, every line run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLPClz8nBHkCw)** **Full course: 51 min: [watch ▶](https://youtu.be/DsKXvhwyNqo)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -170,6 +170,7 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 | [Python requests for DevOps: status codes, timeouts and retries (503, 404, ConnectionError)](https://youtu.be/Opwi_py1dOs) | 10:03 | [`python-api/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-api) |
 | [Python health check script: send an alert and exit with code 1 (cron, CI, Windows)](https://youtu.be/nWCGmAyuGcA) | 7:10 | [`python-script/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-script) |
 | [Python Docker SDK and Kubernetes client for beginners: list and restart containers, list pods](https://youtu.be/naOwg1vwaKg) | 11:11 | [`python-docker/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-docker) |
+| [Python for DevOps full course for beginners: venv, YAML, APIs, an ops script, Docker and Kubernetes](https://youtu.be/DsKXvhwyNqo) | 51:27 | [`python-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/python-full-course) |
 
 #### 📡 Networking for DevOps
 
