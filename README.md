@@ -174,7 +174,7 @@ Python for DevOps from day one: venv and pip, reading JSON and YAML files, and r
 
 #### 📡 Networking for DevOps
 
-Networking from day one, shown on containers you can see: IP addresses, private vs public, ports and DNS, every step run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfyzWHQlptGY)**
+Networking from day one, shown on containers you can see: IP addresses, private vs public, ports and DNS, every step run for real. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfyzWHQlptGY)** **Full course: 87 min: [watch ▶](https://youtu.be/cHJiCs6fsIk)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -184,6 +184,7 @@ Networking from day one, shown on containers you can see: IP addresses, private 
 | [What is DNS? How a name becomes an IP, and why /etc/hosts wins (shown with containers)](https://youtu.be/Eio5Z4abfOo) | 15:15 | [`networking-dns/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-dns) |
 | [CIDR /24 vs /16 and 0.0.0.0/0, explained with Docker networks (what a subnet is)](https://youtu.be/9oHtij_uHcU) | 15:05 | [`networking-subnet/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-subnet) |
 | [NAT and port forwarding explained: build a router with Docker and iptables (MASQUERADE, DNAT, -p)](https://youtu.be/bDt34yVdeTk) | 20:23 | [`networking-nat/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-nat) |
+| [Networking for DevOps full course for beginners: IP, ports, localhost, DNS, subnets, NAT](https://youtu.be/cHJiCs6fsIk) | 1:27:05 | [`networking-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/networking-full-course) |
 
 #### 🔍 Regex, zero to hero
 
