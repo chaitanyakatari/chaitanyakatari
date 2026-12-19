@@ -281,6 +281,7 @@ Kubernetes from your first command: pods, Deployments and Services on a real clu
 | [Pod vs Deployment vs ReplicaSet in Kubernetes: who owns your pods, shown on a real cluster](https://youtu.be/B6ekVSLUNlQ) | 8:46 | [`kubernetes-pods/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-pods) |
 | [ClusterIP vs NodePort vs LoadBalancer in Kubernetes: shown live, and EXTERNAL-IP pending explained](https://youtu.be/IxbfeeDznAc) | 10:23 | [`kubernetes-services/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-services) |
 | [Kubernetes YAML for beginners: a Deployment and a Service line by line, kubectl apply vs create](https://youtu.be/HGdqWsgxYd8) | 9:59 | [`kubernetes-yaml/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-yaml) |
+| [Kubernetes ConfigMaps and Secrets for beginners: env vars, restarts, and why a Secret isn't secret](https://youtu.be/WHiHilpkf_8) | 9:13 | [`kubernetes-config/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/kubernetes-config) |
 
 #### ☸️ Kubernetes errors, fixed live
 
