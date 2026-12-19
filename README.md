@@ -199,7 +199,7 @@ Regular expressions from day one, on a real Linux terminal with grep: find, matc
 
 #### 🔥 Prometheus and Grafana, zero to hero
 
-Monitoring from zero: Prometheus collects the numbers, Grafana draws them, running on your own laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)**
+Monitoring from zero: Prometheus collects the numbers, Grafana draws them, running on your own laptop with Docker Compose, every step shown live. **[Watch the playlist ▶](https://www.youtube.com/playlist?list=PLfphyIH3yrac)** **Full course: 71 min: [watch ▶](https://youtu.be/W4zi88JsLeo)**
 
 | Video | Length | Lab files |
 |---|---|---|
@@ -209,6 +209,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, runni
 | [Grafana dashboard for beginners: from a query to a panel, then import one](https://youtu.be/2NEQ3GUuoKE) | 10:09 | [`prometheus-grafana/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-grafana) |
 | [Prometheus alerts for beginners: an alert that really fires](https://youtu.be/Q9lzX5EKO50) | 10:41 | [`prometheus-alerts/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-alerts) |
 | [Kubernetes monitoring with Prometheus and Grafana: kube-prometheus-stack on kind](https://youtu.be/hI5OkKD1ycA) | 13:47 | [`prometheus-kubernetes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-kubernetes) |
+| [Prometheus and Grafana full course for beginners (PromQL, dashboards, alerts, Kubernetes)](https://youtu.be/W4zi88JsLeo) | 1:10:53 | [`prometheus-full-course/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-full-course) |
 
 #### 🔴 Jenkins, zero to hero
 
