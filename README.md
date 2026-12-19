@@ -266,6 +266,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [What is Nginx? Web server vs reverse proxy, explained with a real container](https://youtu.be/ZW3tAb31V0U) | 14:01 | [`nginx-first/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-first) |
 | [Nginx 502 Bad Gateway: every cause, fixed live (Docker, proxy_pass, localhost, timeouts)](https://youtu.be/ndIYcoMLifo) | 15:02 | [`nginx-502/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-502) |
 | [Nginx config for beginners: server, location, root vs alias (and why your change did nothing)](https://youtu.be/5MClzn_fEp4) | 14:37 | [`nginx-config/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-config) |
+| [Nginx reverse proxy in Docker Compose: proxy_pass, the trailing slash trap, headers, load balancing](https://youtu.be/LvlWgyDDxvM) | 11:33 | [`nginx-proxy/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-proxy) |
 
 #### ☸️ Kubernetes, zero to hero
 
