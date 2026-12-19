@@ -268,6 +268,7 @@ Nginx from zero: a web server and a reverse proxy in real containers, every comm
 | [Nginx config for beginners: server, location, root vs alias (and why your change did nothing)](https://youtu.be/5MClzn_fEp4) | 14:37 | [`nginx-config/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-config) |
 | [Nginx reverse proxy in Docker Compose: proxy_pass, the trailing slash trap, headers, load balancing](https://youtu.be/LvlWgyDDxvM) | 11:33 | [`nginx-proxy/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-proxy) |
 | [Nginx 403 Forbidden: every common cause, fixed live (permissions, index, deny rules)](https://youtu.be/BNwzP_XoL8I) | 10:51 | [`nginx-403/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-403) |
+| [HTTPS on Nginx for beginners: self-signed certificate, listen 443 ssl, redirect HTTP to HTTPS](https://youtu.be/ZdsCpvT_P40) | 11:20 | [`nginx-https/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/nginx-https) |
 
 #### ☸️ Kubernetes, zero to hero
 
