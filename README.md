@@ -205,6 +205,7 @@ Monitoring from zero: Prometheus collects the numbers, Grafana draws them, runni
 | [PromQL for beginners: rate vs increase, sum by, and your first useful query](https://youtu.be/Hufd8TN_98Q) | 11:18 | [`prometheus-promql/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-promql) |
 | [Grafana dashboard for beginners: from a query to a panel, then import one](https://youtu.be/2NEQ3GUuoKE) | 10:09 | [`prometheus-grafana/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-grafana) |
 | [Prometheus alerts for beginners: an alert that really fires](https://youtu.be/Q9lzX5EKO50) | 10:41 | [`prometheus-alerts/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-alerts) |
+| [Kubernetes monitoring with Prometheus and Grafana: kube-prometheus-stack on kind](https://youtu.be/hI5OkKD1ycA) | 13:47 | [`prometheus-kubernetes/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/prometheus-kubernetes) |
 
 #### 🔴 Jenkins, zero to hero
 
