@@ -339,6 +339,7 @@ Helm from day one: install a whole app on Kubernetes with one command, then char
 | Video | Length | Lab files |
 |---|---|---|
 | [What is Helm? Install a whole app on Kubernetes with one command (Helm 4, for beginners)](https://youtu.be/mFhOKe6JGnA) | 9:09 | [`helm-what/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-what) |
+| [Find a Helm chart and pick its version: helm repo, search, --version, OCI (Helm 4, for beginners)](https://youtu.be/fNJACJQCGy8) | 8:51 | [`helm-repo/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-repo) |
 
 #### ⎈ Helm, hands-on
 
