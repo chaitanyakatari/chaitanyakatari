@@ -341,6 +341,7 @@ Helm from day one: install a whole app on Kubernetes with one command, then char
 | [What is Helm? Install a whole app on Kubernetes with one command (Helm 4, for beginners)](https://youtu.be/mFhOKe6JGnA) | 9:09 | [`helm-what/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-what) |
 | [Find a Helm chart and pick its version: helm repo, search, --version, OCI (Helm 4, for beginners)](https://youtu.be/fNJACJQCGy8) | 8:51 | [`helm-repo/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-repo) |
 | [Change a Helm app without touching its YAML: --set, values files and helm get values (Helm 4)](https://youtu.be/yNyCREp5l1A) | 8:17 | [`helm-values/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-values) |
+| [helm upgrade without losing your settings: -f, --reuse-values, --reset-then-reuse-values (Helm 4)](https://youtu.be/IiJvwjJ9DRk) | 6:55 | [`helm-keep/`](https://github.com/chaitanyakatari/ckthedevopsguy-labs/tree/main/helm-keep) |
 
 #### ⎈ Helm, hands-on
 
