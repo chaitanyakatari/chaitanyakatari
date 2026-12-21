@@ -9,7 +9,6 @@
   <a href="https://ckthedevopsguy.com"><img src="https://img.shields.io/badge/Website-ckthedevopsguy.com-FF8700?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
   <a href="https://www.youtube.com/@CKTheDevOpsGuy?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-CK%20The%20DevOps%20Guy-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   <a href="https://www.linkedin.com/in/chaitanya-prakash-katari-3105b3154/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://www.fiverr.com/s/gvyVexA"><img src="https://img.shields.io/badge/Fiverr-Hire%20me-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr"></a>
 </p>
 
 ---
@@ -402,4 +401,4 @@ GitOps with Argo CD from the ground up, each concept shown live on a real Kubern
 - $ **Cloud cost:** find and kill the waste in your cloud bill
 - ⇪ **Migrations:** on-prem to cloud, without breaking production
 
-👉 **[ckthedevopsguy.com](https://ckthedevopsguy.com)** · **[Hire me on Fiverr](https://www.fiverr.com/s/gvyVexA)**
+👉 **[ckthedevopsguy.com](https://ckthedevopsguy.com)** · **[Message me on LinkedIn](https://www.linkedin.com/in/chaitanya-prakash-katari-3105b3154/)**
